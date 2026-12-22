@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.alphax2.donviewer</id>
+
+  <name>DonViewer</name>
+  <summary>DonViewer allows to open, show and browse *.donv files from digital whiteboards.</summary>
+
+  <metadata_license>FSFAP</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+
+  <description>
+    <p>
+      DonViewer is a simple application to open, display and browse *.donv files created with the 'Digitale Tafel' applications on Windows (DYFZ-Board) and also Android, as used by heinekingmedia and maybe other brands for digital whiteboards used in schools.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.alphax2.donviewer.desktop</launchable>
+</component>

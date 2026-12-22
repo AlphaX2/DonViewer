@@ -1,0 +1,57 @@
+# German translations for PACKAGE package.
+# Copyright (C) 2026 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Gabriel.Berkigt <alphax2-dev@mailbox.org>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 18:13+0100\n"
+"PO-Revision-Date: 2026-12-17 18:42+0100\n"
+"Last-Translator: AlphaX2 <alphax2-dev@mailbox.org>\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: main.py:72
+msgid "File or path was not found."
+msgstr "Datei oder Pfad wurde nicht gefunden."
+
+#: main.py:105
+msgid "Open File..."
+msgstr "Öffne Datei..."
+
+#: main.py:106
+msgid "About DonViewer"
+msgstr "Über DonViewer"
+
+#: main.py:119
+msgid "Select File"
+msgstr "Datei wählen"
+
+#: main.py:136
+msgid ""
+"DonViewer is a simple application to open, display and browse *.donv files "
+"created with the 'Digitale Tafel' applications on Windows (DYFZ-Board) and "
+"also Android, as used by heinekingmedia and maybe other brands for digital "
+"whiteboards used in schools."
+msgstr ""
+"DonViewer ist eine einfache Anwendung, um *.donv Dateien zu öffnen, "
+"anzuzeigen und zu durchsuchen, die mit der 'Digitale Tafel' Anwendung unter "
+"Windows (DYFZ-Board) oder Android erstellt wurden, wie sie von heinekingmedia "
+"und womöglich anderen Herstellern digitaler Tafeln für Schulen verwendet werden."
+#: main.py:147
+msgid "Pages"
+msgstr "Seiten"
+
+#: main.py:216
+msgid "Dialog was canceled by the user."
+msgstr "Dialog wurde durch den Nutzer abgebrochen."
+
+#: main.py:317 main.py:348
+msgid "Page "
+msgstr "Seite "

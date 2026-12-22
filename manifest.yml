@@ -1,0 +1,25 @@
+id: io.github.alphax2.donviewer
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: donviewer
+
+separate-locales: false
+
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+
+modules:
+  - name: donviewer
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 main.py /app/bin/donviewer
+      - install -Dm644 data/io.github.alphax2.donviewer.desktop /app/share/applications/io.github.alphax2.donviewer.desktop
+      - install -Dm644 icons/io.github.alphax2.donviewer.svg /app/share/icons/hicolor/scalable/apps/io.github.alphax2.donviewer.svg
+      - install -Dm644 po/de/LC_MESSAGES/io.github.alphax2.donviewer.mo /app/share/locale/de/LC_MESSAGES/io.github.alphax2.donviewer.mo
+      - install -Dm644 data/io.github.alphax2.donviewer.metainfo.xml /app/share/metainfo/io.github.alphax2.donviewer.metainfo.xml
+    sources:
+      - type: dir
+        path: .

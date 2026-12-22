@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=DonViewer
+Exec=donviewer %F
+Type=Application
+Icon=io.github.alphax2.donviewer
+Categories=Office;Utility;
+MimeType=application/x-donv;

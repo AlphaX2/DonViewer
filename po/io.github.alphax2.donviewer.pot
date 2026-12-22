@@ -1,0 +1,54 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 18:13+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: main.py:72
+msgid "File or path was not found."
+msgstr ""
+
+#: main.py:105
+msgid "Open File..."
+msgstr ""
+
+#: main.py:106
+msgid "About DonViewer"
+msgstr ""
+
+#: main.py:119
+msgid "Select File"
+msgstr ""
+
+#: main.py:136
+msgid ""
+"DonViewer is a simple application to open, display and browse *.donv files "
+"created with the 'Digitale Tafel' applications on Windows (DYFZ-Board) and "
+"also Android, as used by heinekingmedia and maybe other brands for digital "
+"whiteboards used in schools."
+msgstr ""
+
+#: main.py:147
+msgid "Pages"
+msgstr ""
+
+#: main.py:216
+msgid "Dialog was canceled by the user."
+msgstr ""
+
+#: main.py:317 main.py:348
+msgid "Page "
+msgstr ""
